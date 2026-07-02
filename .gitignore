@@ -1,0 +1,29 @@
+# VS Code
+.vscode/
+
+# IntelliJ
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node.js
+node_modules/
+
+# Java
+target/
+*.class
+
+# Logs
+*.log
+
+# Linux/macOS
+.DS_Store
+Thumbs.db
+
+# Ambiente
+.env
+.env.*
